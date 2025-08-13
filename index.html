@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            transition: background-color 0.3s ease;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .button-container {
+            display: flex;
+            gap: 15px;
+        }
+
+        .color-btn {
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .color-btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        /* Individual button colors */
+        .red { background-color: #e74c3c; }
+        .green { background-color: #27ae60; }
+        .blue { background-color: #2980b9; }
+        .yellow { background-color: #f1c40f; color: black; }
+        .purple { background-color: #8e44ad; }
+    </style>
+</head>
+<body>
+
+    <h1>🎨 Color Changer</h1>
+    <div class="button-container">
+        <button class="color-btn red">Red</button>
+        <button class="color-btn green">Green</button>
+        <button class="color-btn blue">Blue</button>
+        <button class="color-btn yellow">Yellow</button>
+        <button class="color-btn purple">Purple</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
